@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f7faff; /* Light White */
+    color: #003366; /* Deep Blue Text */
+}
+
+/* HEADER */
+header {
+    background: #003D99; /* Premium Blue */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #aee1ff; /* Soft Blue Hover */
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0, 64, 128, 0.5), rgba(0, 64, 128, 0.6)),
+    url('https://via.placeholder.com/1600x800/0099FF/FFFFFF') center/cover;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 52px;
+    color: #e6f5ff;
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+button {
+    background: #007BFF;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #005FCC;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 50px;
+    text-align: center;
+}
+
+.product-grid {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: white;
+    width: 230px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #cce6ff;
+    box-shadow: 0 0 12px #cce6ff;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    border-color: #007BFF;
+    box-shadow: 0 0 18px #89c9ff;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* SINGLE PRODUCT */
+.single-product {
+    text-align: center;
+    padding: 50px;
+}
+
+/* CART ITEMS */
+.cart-item {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px;
+    border: 1px solid #cce6ff;
+}
+
+/* CHECKOUT INPUTS */
+.checkout input {
+    width: 80%;
+    padding: 12px;
+    margin: 15px 0;
+    border: none;
+    border-bottom: 2px solid #007BFF;
+    background: transparent;
+    font-size: 16px;
+    color: #003366;
+}
+
